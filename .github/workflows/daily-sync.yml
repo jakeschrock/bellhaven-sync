@@ -1,0 +1,29 @@
+# Runs the read-only pipeline every morning and commits the fresh proposal list.
+# It never writes to the CRM: writes only happen when a human approves in the review app.
+# Not live: to turn on, add a repository secret named BELLHAVEN_API_TOKEN.
+name: Daily Bellhaven sync
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 11:00 UTC = 6am Eastern
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python pipeline.py
+        env:
+          BELLHAVEN_API_TOKEN: ${{ secrets.BELLHAVEN_API_TOKEN }}
+      - name: Commit updated proposals
+        run: |
+          git config user.name "bellhaven-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/proposals.json
+          git diff --cached --quiet || git commit -m "Daily sync: refresh proposals"
+          git push

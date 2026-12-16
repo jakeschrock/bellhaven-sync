@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+snapshots/
+.venv/
+data/practice_decisions.json
+CLAUDE.md
+CHEAT_SHEET.md

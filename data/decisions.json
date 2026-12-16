@@ -1,0 +1,193 @@
+{
+  "rename:00191H7JR16471SZ34:Bellhaven at Sycamore Ridge": {
+    "decision": "approved",
+    "at": "2026-12-16T20:23:56+00:00",
+    "detail": "Written to CRM. "
+  },
+  "rename:001RJU1X4NBWC1Q0G7:Bellhaven of Chagrin Falls": {
+    "decision": "approved",
+    "at": "2026-12-16T21:01:41+00:00",
+    "title": "Outdated name: 'Riverbend Manor Care Center' -> 'Bellhaven of Chagrin Falls'",
+    "detail": "Written to CRM. "
+  },
+  "rename:0017MN2JYAJBDS8WQZ:Bellhaven Willow Creek": {
+    "decision": "approved",
+    "at": "2026-12-16T21:13:18+00:00",
+    "title": "Outdated name: 'Sunny Acres Retirement Home' -> 'Bellhaven Willow Creek'",
+    "detail": "Written to CRM. "
+  },
+  "rename:001TZCSTBZFM6K5BGN:Bellhaven Rehabilitation & Nursing of Grove City": {
+    "decision": "approved",
+    "at": "2026-12-16T21:20:37+00:00",
+    "title": "Name spelling: 'Bellhaven Rehab and Nursing of Grove City' -> 'Bellhaven Rehabilitation & Nursing of Grove City'",
+    "detail": "Written to CRM. "
+  },
+  "rename:0010KJFP601YNTZVDA:The Arbors at Bellhaven - Dayton": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:21+00:00",
+    "title": "Name spelling: 'Arbors at Bellhaven Dayton' -> 'The Arbors at Bellhaven - Dayton'",
+    "detail": "Written to CRM. "
+  },
+  "rename:001RJ0D7Z5MAZN5HX5:Bellhaven Healthcare Centre of Ashland": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:23+00:00",
+    "title": "Name spelling: 'Bellhaven Health Care Center of Ashland' -> 'Bellhaven Healthcare Centre of Ashland'",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:001JD2MWRA74LTSN24": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:25+00:00",
+    "title": "Mark Harborview Nursing & Rehab of Port Clinton (001JD2MWRA74LTSN24) as duplicate of Bellhaven of Port Clinton (001UELXDAKFRKB8932) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:001BLYF02K97SZLZHH": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:27+00:00",
+    "title": "Mark Harborview Shores of Erie (001BLYF02K97SZLZHH) as duplicate of Bellhaven Shores of Erie (001CVBBCSDM7YHN220) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "reparent:001WR41PYNWXCAE2X4": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:32+00:00",
+    "title": "Move Kettering Care Centre from 'Harborview Care Group (Parent Account)' to Bellhaven",
+    "detail": "Written to CRM. "
+  },
+  "rename:001WR41PYNWXCAE2X4:Bellhaven of Kettering": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:34+00:00",
+    "title": "Outdated name: 'Kettering Care Centre' -> 'Bellhaven of Kettering'",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:0016KTS1UAWBRXS09J": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:35+00:00",
+    "title": "Mark Kettering Nursing & Rehabilitation (0016KTS1UAWBRXS09J) as duplicate of Kettering Care Centre (001WR41PYNWXCAE2X4) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:001B7XZAA3AFALS9GP": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:36+00:00",
+    "title": "Mark Kettering Senior Campus (001B7XZAA3AFALS9GP) as duplicate of Kettering Care Centre (001WR41PYNWXCAE2X4) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:0011AB44D05WLA9HTX": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:38+00:00",
+    "title": "Mark Cedar Trail of Monroe (0011AB44D05WLA9HTX) as duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:00159PL81N38KM4FHM": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:39+00:00",
+    "title": "Mark Monroe Gardens Care Center (00159PL81N38KM4FHM) as duplicate of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "reparent:001LGFPBJY4N9MB6KL": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:45+00:00",
+    "title": "Move Bellhaven Crossings of Lima from 'Harborview Care Group (Parent Account)' to Bellhaven",
+    "detail": "Written to CRM. "
+  },
+  "reparent:001H1JMVZWP46D5VUF": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:50+00:00",
+    "title": "Move Cedar Trail of Zanesville from 'Cedar Trail Communities (Parent Account)' to Bellhaven",
+    "detail": "Written to CRM. "
+  },
+  "rename:001H1JMVZWP46D5VUF:Bellhaven of Zanesville": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:54+00:00",
+    "title": "Outdated name: 'Cedar Trail of Zanesville' -> 'Bellhaven of Zanesville'",
+    "detail": "Written to CRM. "
+  },
+  "fix_address:001NXP9X46CWEPSLSV:3156 W Prospect Rd 44004": {
+    "decision": "approved",
+    "at": "2026-12-16T21:47:57+00:00",
+    "title": "Fix address of Bellhaven of Ashtabula: billing_street -> 3156 W Prospect Rd",
+    "detail": "Written to CRM. "
+  },
+  "duplicate:001QU150PM4Z15UA71": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:02+00:00",
+    "title": "Mark Bellhaven of Owosso (001QU150PM4Z15UA71) as duplicate of Bellhaven of Owosso (001EGU7BMJ942ZTRE6) and set Inactive",
+    "detail": "Written to CRM. "
+  },
+  "fix_address:001CF3LDWVRGL09P4F:2222 Gallia St 45662": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:05+00:00",
+    "title": "Fix address of Bellhaven of Portsmouth: billing_zip -> 45662",
+    "detail": "Written to CRM. "
+  },
+  "rename:0013NUZQHQUEZ8DXEG:Bellhaven of Chesterton": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:16+00:00",
+    "title": "Outdated name: 'Chesterton Senior Commons' -> 'Bellhaven of Chesterton'",
+    "detail": "Written to CRM. "
+  },
+  "link_sold:001SXSF4ELF0Z2LGDM:0017JP8Z1UQ763BVK3": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:24+00:00",
+    "title": "Bellhaven of Sandusky left Bellhaven: link to new owner's account Millstone Care of Sandusky",
+    "detail": "Written to CRM. "
+  },
+  "gone:0016PVXH4B25HWR7QE": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:30+00:00",
+    "title": "Bellhaven of Coldwater is no longer on the website: set Needs Review",
+    "detail": "Written to CRM. "
+  },
+  "reparent:001UKEFGADQ8YCZ4YM": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:35+00:00",
+    "title": "Move Bellhaven Meadows of Findlay from '(no parent)' to Bellhaven",
+    "detail": "Written to CRM. "
+  },
+  "gone:00116ETS45BL7DTQP7": {
+    "decision": "approved",
+    "at": "2026-12-16T21:48:46+00:00",
+    "title": "Bellhaven Care Center of Alliance is no longer on the website: set Needs Review",
+    "detail": "Written to CRM. "
+  },
+  "create:bellhaven-of-batavia": {
+    "decision": "approved",
+    "at": "2026-12-16T21:49:48+00:00",
+    "title": "Create new account: Bellhaven of Batavia",
+    "detail": "Written to CRM. "
+  },
+  "create:bellhaven-at-union-square": {
+    "decision": "approved",
+    "at": "2026-12-16T21:54:26+00:00",
+    "title": "Create new account: Bellhaven at Union Square",
+    "detail": "Written to CRM. "
+  },
+  "create:bellhaven-of-carlisle": {
+    "decision": "approved",
+    "at": "2026-12-16T21:54:30+00:00",
+    "title": "Create new account: Bellhaven of Carlisle",
+    "detail": "Written to CRM. "
+  },
+  "create:amberly-manor": {
+    "decision": "approved",
+    "at": "2026-12-16T21:54:31+00:00",
+    "title": "Create new account: Amberly Manor",
+    "detail": "Written to CRM. "
+  },
+  "chow:001U6RW32TY0WSXZZB": {
+    "decision": "approved",
+    "at": "2026-12-16T21:54:44+00:00",
+    "title": "Change of ownership: new Bellhaven account for Bellhaven of Tiffin (old: Bellhaven of Tiffin)",
+    "detail": "Written to CRM. New account id: 001D3873DC82D4D37A"
+  },
+  "chow:001A34WFSUYHCRBLFT": {
+    "decision": "approved",
+    "at": "2026-12-16T21:56:33+00:00",
+    "title": "Change of ownership: new Bellhaven account for Bellhaven of Marietta (old: Bellhaven of Marietta)",
+    "detail": "Written to CRM. New account id: 0010D85A714D678737"
+  },
+  "retire_parent:001FJZYHR7MLFMNPLL": {
+    "decision": "approved",
+    "at": "2026-12-16T21:56:34+00:00",
+    "title": "Set parent company Harborview Care Group (Parent Account) Inactive: no live facilities left",
+    "detail": "Written to CRM. "
+  }
+}
