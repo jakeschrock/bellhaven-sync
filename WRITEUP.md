@@ -1,6 +1,6 @@
 # Bellhaven sync: writeup (draft)
 
-**Time spent:** _[fill in]_
+**Time spent:** About 2 hours (workspace opened 1:58 PM, last approval and final audit just before 4:00 PM).
 
 **Matching approach.** I treat the address as the identity of a facility and the name as evidence, because names
 change after acquisitions but buildings don't move. Both sides are cleaned (standard abbreviations, no punctuation)
